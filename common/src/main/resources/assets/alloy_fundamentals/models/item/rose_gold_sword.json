@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "alloy_fundamentals:item/rose_gold_sword"
+  }
+}

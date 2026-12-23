@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:copper_ingot",
+  "base": "minecraft:gold_ingot",
+  "result": {
+    "id": "alloy_fundamentals:rose_gold_ingot"
+  }
+}

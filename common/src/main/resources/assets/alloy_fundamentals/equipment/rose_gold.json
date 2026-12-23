@@ -1,0 +1,29 @@
+{
+  "layers": {
+    "horse_body": [
+      {
+        "texture": "alloy_fundamentals:rose_gold"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "alloy_fundamentals:rose_gold"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "alloy_fundamentals:rose_gold"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "alloy_fundamentals:rose_gold"
+      }
+    ],
+    "nautilus_body": [
+      {
+        "texture": "alloy_fundamentals:rose_gold"
+      }
+    ]
+  }
+}
