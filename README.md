@@ -11,7 +11,7 @@
 ## Documentation & Links
 
 * **Full Mechanics, Stats & Integration Guide:** [GitHub Wiki](https://github.com/PhantasmalKnight/MultiLoader-Alloyed_Gold_Fundamentals/wiki)
-* **Downloads:** [CurseForge](#) | [Modrinth](#)
+* **Downloads:** [CurseForge](#) | [Modrinth](https://modrinth.com/mod/alloyed-gold-fundamentals)
 * **Companion Mod:** [Treasure Fundamentals](https://github.com/PhantasmalKnight/MultiLoader_Treasure_Fundamentals)
 
 ---
