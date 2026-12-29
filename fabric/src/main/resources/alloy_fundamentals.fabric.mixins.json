@@ -4,9 +4,7 @@
   "package": "com.phantasmalknight.alloy_fundamentals.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
-  "client": [
-    "MixinTitleScreen"
-  ],
+  "client": [],
   "server": [],
   "injectors": {
     "defaultRequire": 1

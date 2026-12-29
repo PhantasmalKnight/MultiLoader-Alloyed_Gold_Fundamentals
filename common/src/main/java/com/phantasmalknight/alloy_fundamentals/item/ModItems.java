@@ -15,6 +15,9 @@ import java.util.function.Function;
 public class ModItems {
     protected static final Map<ResourceKey<Item>, Item> ITEMS = new LinkedHashMap<>();
 
+    public static final Item ROSE_GOLD_NUGGET =
+            registerItem("rose_gold_nugget", Item::new);
+
     public static final Item ROSE_GOLD_INGOT =
             registerItem("rose_gold_ingot",
                     properties -> new Item(properties.trimMaterial(ModTrimMaterials.ROSE_GOLD)));

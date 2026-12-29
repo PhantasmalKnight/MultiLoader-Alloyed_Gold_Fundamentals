@@ -4,10 +4,17 @@ import com.phantasmalknight.alloy_fundamentals.block.ModBlocks;
 import com.phantasmalknight.alloy_fundamentals.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.NestedLootTable;
 
 import static com.phantasmalknight.alloy_fundamentals.block.ModBlocks.ROSE_GOLD_BLOCK;
 import static com.phantasmalknight.alloy_fundamentals.item.ModItems.*;
@@ -25,6 +32,7 @@ public class AlloyFundamentals implements ModInitializer {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
                 output.insertAfter(Items.GOLD_INGOT, ROSE_GOLD_INGOT);
+                output.insertAfter(Items.GOLD_NUGGET, ROSE_GOLD_NUGGET);
             });
 
             CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
@@ -53,5 +61,30 @@ public class AlloyFundamentals implements ModInitializer {
                         ROSE_GOLD_SHOVEL,
                         ROSE_GOLD_HOE);
             });
+
+        Identifier tfTier15 = Identifier.fromNamespaceAndPath("treasure_fundamentals", "tiers/tier_1_5");
+        Identifier tfTier2 = Identifier.fromNamespaceAndPath("treasure_fundamentals", "tiers/tier_2");
+
+        ResourceKey<LootTable> roseGoldTier15 = ResourceKey.create(
+                Registries.LOOT_TABLE,
+                Identifier.fromNamespaceAndPath(Constants.MOD_ID, "inject/rose_gold_tier_1_5")
+        );
+        ResourceKey<LootTable> roseGoldTier2 = ResourceKey.create(
+                Registries.LOOT_TABLE,
+                Identifier.fromNamespaceAndPath(Constants.MOD_ID, "inject/rose_gold_tier_2")
+        );
+
+        LootTableEvents.MODIFY.register((key, tableBuilder, source, registries) -> {
+            Identifier id = key.identifier();
+            if (id.equals(tfTier15)) {
+                registries.lookupOrThrow(Registries.LOOT_TABLE).get(roseGoldTier15).ifPresent(holder ->
+                        tableBuilder.withPool(LootPool.lootPool().add(NestedLootTable.lootTableReference(holder)))
+                );
+            } else if (id.equals(tfTier2)) {
+                registries.lookupOrThrow(Registries.LOOT_TABLE).get(roseGoldTier2).ifPresent(holder ->
+                        tableBuilder.withPool(LootPool.lootPool().add(NestedLootTable.lootTableReference(holder)))
+                );
+            }
+        });
     }
 }

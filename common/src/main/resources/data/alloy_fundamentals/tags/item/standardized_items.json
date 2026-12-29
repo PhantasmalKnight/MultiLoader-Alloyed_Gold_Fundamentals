@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#alloy_fundamentals:disabled_copper_gear",
+      "required": false
+    }
+  ]
+}

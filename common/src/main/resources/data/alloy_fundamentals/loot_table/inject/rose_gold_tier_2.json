@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": { "type": "minecraft:random_chance", "chance": 0.35 },
+      "entries": [
+        { "type": "minecraft:item", "name": "alloy_fundamentals:rose_gold_nugget", "weight": 75, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 3, "max": 6 } } },
+        { "type": "minecraft:item", "name": "alloy_fundamentals:rose_gold_ingot", "weight": 25, "modifier": { "type": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 1, "max": 2 } } }
+      ]
+    }
+  ]
+}

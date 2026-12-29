@@ -33,6 +33,7 @@ public class AlloyFundamentals {
     private void buildCreativeTab(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             insertAfter(event, Items.GOLD_INGOT, ROSE_GOLD_INGOT);
+            insertAfter(event, Items.GOLD_NUGGET, ROSE_GOLD_NUGGET);
         } else if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             insertAfter(event, Items.GOLD_BLOCK, ROSE_GOLD_BLOCK);
         } else if (event.getTabKey() == CreativeModeTabs.COMBAT) {

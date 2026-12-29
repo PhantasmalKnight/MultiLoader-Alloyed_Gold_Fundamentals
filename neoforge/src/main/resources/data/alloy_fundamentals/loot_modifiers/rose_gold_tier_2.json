@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "treasure_fundamentals:tiers/tier_2"
+    }
+  ],
+  "table": "alloy_fundamentals:inject/rose_gold_tier_2"
+}

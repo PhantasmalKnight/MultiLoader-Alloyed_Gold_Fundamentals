@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "alloy_fundamentals:rose_gold_nugget" }] }
+    }
+  },
+  "rewards": { "recipes": ["alloy_fundamentals:rose_gold_ingot_from_nuggets"] }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    "alloy_fundamentals:rose_gold_sword",
+    "alloy_fundamentals:rose_gold_spear",
+    "alloy_fundamentals:rose_gold_pickaxe",
+    "alloy_fundamentals:rose_gold_axe",
+    "alloy_fundamentals:rose_gold_shovel",
+    "alloy_fundamentals:rose_gold_hoe",
+    "alloy_fundamentals:rose_gold_helmet",
+    "alloy_fundamentals:rose_gold_chestplate",
+    "alloy_fundamentals:rose_gold_leggings",
+    "alloy_fundamentals:rose_gold_boots",
+    "alloy_fundamentals:rose_gold_horse_armor",
+    "alloy_fundamentals:rose_gold_nautilus_armor"
+  ],
+  "result": {
+    "id": "alloy_fundamentals:rose_gold_nugget"
+  }
+}

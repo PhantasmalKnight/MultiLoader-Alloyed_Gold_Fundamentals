@@ -4,7 +4,11 @@
   "package": "com.phantasmalknight.alloy_fundamentals.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "PiglinAiMixin"
+    "PiglinAiMixin",
+    "RecipeManagerMixin",
+    "RecipeMapAccessor",
+    "MobEquipmentMixin",
+    "LootTableMixin"
   ],
   "client": [],
   "server": [],
