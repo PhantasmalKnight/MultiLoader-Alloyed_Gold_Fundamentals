@@ -10,6 +10,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.util.RandomSource;
+import net.minecraft.util.context.ContextKeySet;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -17,8 +18,9 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootTable;
-import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
@@ -28,6 +30,9 @@ import java.util.stream.Stream;
 
 @Mixin(LootTable.class)
 public abstract class LootTableMixin {
+
+    @Shadow
+    private ContextKeySet paramSet;
 
     private static final ResourceKey<LootTable> TF_TIER_3_KEY = ResourceKey.create(
             Registries.LOOT_TABLE,
@@ -40,7 +45,7 @@ public abstract class LootTableMixin {
             argsOnly = true
     )
     private Consumer<ItemStack> alloyFundamentals$replaceLoot(Consumer<ItemStack> originalOutput, LootContext context) {
-        if (context.hasParameter(LootContextParams.THIS_ENTITY) || context.hasParameter(LootContextParams.BLOCK_STATE)) {
+        if (paramSet != LootContextParamSets.CHEST && paramSet != LootContextParamSets.VAULT) {
             return originalOutput;
         }
 
