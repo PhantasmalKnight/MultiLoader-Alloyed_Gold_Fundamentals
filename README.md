@@ -10,10 +10,10 @@
 
 ## Documentation & Links
 
-* **Full Mechanics, Stats & Integration Guide:** [GitHub Wiki]([https://github.com](https://github.com/PhantasmalKnight/MultiLoader-Alloyed_Gold_Fundamentals/wiki))
+* **Full Mechanics, Stats & Integration Guide:** [GitHub Wiki](https://github.com/PhantasmalKnight/MultiLoader-Alloyed_Gold_Fundamentals/wiki)
 * **Downloads:** [CurseForge](#) | [Modrinth](#)
-* **Companion Mod:** [Treasure Fundamentals]([https://github.com](https://github.com/PhantasmalKnight/MultiLoader_Treasure_Fundamentals))
+* **Companion Mod:** [Treasure Fundamentals](https://github.com/PhantasmalKnight/MultiLoader_Treasure_Fundamentals)
 
 ---
 
-*Built using [Jared's MultiLoader-Template]([https://github.com](https://github.com/jaredlll08/MultiLoader-Template)).*
+*Built using [Jared's MultiLoader-Template](https://github.com/jaredlll08/MultiLoader-Template).*
